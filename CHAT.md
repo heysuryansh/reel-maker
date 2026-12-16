@@ -22,7 +22,7 @@ a detail, title cards, their music under it and their own recorded voice over it
 ## Steps
 
 1. **Get the engine.** Try in this order, and stop at the first that works:
-   - Download `https://raw.githubusercontent.com/suryansh-raven-dev/reel-maker/main/chat/chat_video.py`
+   - Download `https://raw.githubusercontent.com/heysuryansh/reel-maker/main/chat/chat_video.py`
      into your sandbox.
    - If your sandbox has no internet but you can read web pages, read that address and
      save its text, unchanged, as `chat_video.py`.
