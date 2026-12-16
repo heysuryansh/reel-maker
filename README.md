@@ -42,6 +42,17 @@ credited. In the devotional sample the verse is shown, not spoken: a shloka need
 own voice. The calm sample is what you get when you name no voice: a deep, slow male
 voice.
 
+## Design decisions
+
+- **Just say what you want.** The agent writes the script, splits it into scenes and picks motion and captions. You never edit a file.
+- **Nothing paid.** No subscription, no account, no key.
+- **Licences in plain words.** Found media is shown with its author and licence before anything is used, only licences that allow a public, edited video are kept, and the credits are written for you.
+- **Clear of the apps' buttons.** Words and graphics stay out of the strips where Shorts, Reels and TikTok draw their own buttons.
+- **A check before hand-over.** A reel with the wrong size, no voice, captions off the frame or words under the apps' buttons is refused.
+- **Change one scene, check one scene.** Ask for a change to scene 3 and you check that scene alone, then the reel.
+
+How these become a product with a face: [the Studio case study](https://heysuryansh.github.io/studio/#/play/Main).
+
 ## Use it in a chat app (ChatGPT, Claude, Gemini)
 
 No coding tools needed. In a chat that can run code:
