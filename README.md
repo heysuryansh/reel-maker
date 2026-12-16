@@ -6,6 +6,15 @@ adds captions, moves your pictures and clips, and hands you a finished video. It
 with any agent that can run commands on your computer (Claude Code, Codex, Cursor, Gemini
 CLI and others), and in a simpler form inside a plain chat app. Nothing paid: no subscription, no account, no key.
 
+<p>
+<img src="examples/three-views-cover.jpg" height="290" alt="A travel reel: 3 views worth the trip">
+<img src="examples/three-views-hi-cover.jpg" height="290" alt="The same reel in Hindi">
+<img src="examples/gita-2-47-cover.jpg" height="290" alt="A devotional reel in the cinematic look">
+<img src="examples/more-stars-cover.jpg" height="290" alt="A motion graphics reel: 3 steps to more stars">
+</p>
+
+*Four reels it made, each from a few sentences. They play below, with sound.*
+
 **English** · [full HD file](examples/three-views.mp4) · [reel file](examples/three-views.json) · [credits](examples/three-views-credits.txt)
 
 https://github.com/user-attachments/assets/a1157a55-4190-4ae9-9c86-5bf2563be32f
