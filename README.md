@@ -1,5 +1,7 @@
 # Reel Maker
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="examples/banner-dark.png"><img src="examples/banner.png" alt="Reel Maker: say it, get the reel"></picture>
+
 A skill for AI agents that makes YouTube Shorts and Instagram Reels, and the same video in
 square, 4:5, 5:4 or widescreen. You say what you want; it writes the script, voices it,
 adds captions, moves your pictures and clips, and hands you a finished video. It works
