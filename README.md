@@ -81,7 +81,7 @@ Sections 13 to 17 are for people who want to see how it is built.
 Claude Code:
 
 ```
-/plugin marketplace add suryansh-raven-dev/reel-maker
+/plugin marketplace add heysuryansh/reel-maker
 ```
 
 ```
@@ -93,7 +93,7 @@ To update later, run `/plugin marketplace update reel-maker`.
 Any other agent (Codex, Cursor, Gemini CLI, Copilot, Windsurf and the like):
 
 ```bash
-git clone https://github.com/suryansh-raven-dev/reel-maker
+git clone https://github.com/heysuryansh/reel-maker
 ```
 
 Open the cloned folder in your agent. The agent reads [AGENTS.md](AGENTS.md), which sends
